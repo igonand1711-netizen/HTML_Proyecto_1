@@ -57,3 +57,9 @@ section {
 th { background: var(--primario); color: #fff; text-align: left; }
 th, td { padding: .6rem .8rem; border: none; border-bottom: 1px solid #e6eef0; }
 td img { width: 40px; }
+
+.bloques {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.2rem;
+}
