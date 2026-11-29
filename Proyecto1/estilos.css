@@ -63,3 +63,13 @@ td img { width: 40px; }
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 1.2rem;
 }
+
+.bloque {
+  display: block;
+  background: var(--tarjeta);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 1.2rem;
+  text-align: center;
+  border-top: 5px solid var(--primario);
+}
