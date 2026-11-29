@@ -75,3 +75,4 @@ td img { width: 40px; }
 }
 
 .bloque h3 { margin: .5rem 0; color: var(--primario); }
+.bloque p { margin: 0; font-size: 0.95rem; line-height: 1.4; }
