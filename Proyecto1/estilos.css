@@ -73,3 +73,5 @@ td img { width: 40px; }
   text-align: center;
   border-top: 5px solid var(--primario);
 }
+
+.bloque h3 { margin: .5rem 0; color: var(--primario); }
