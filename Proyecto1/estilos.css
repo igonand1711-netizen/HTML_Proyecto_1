@@ -53,3 +53,7 @@ section {
   border-radius: var(--radio);
   box-shadow: var(--sombra);
 }
+
+th { background: var(--primario); color: #fff; text-align: left; }
+th, td { padding: .6rem .8rem; border: none; border-bottom: 1px solid #e6eef0; }
+td img { width: 40px; }
