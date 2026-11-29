@@ -21,22 +21,12 @@ header{
   background: linear-gradient(135deg, #2a9d8f, #7bc9c9);
   margin: 0 -1rem 1.5rem;
   padding: 1rem 2rem;
-  display: flex; justify-content: space-between; align-items: center;
-  flex-wrap: wrap;
+  display: flex; justify-content: space-between; 
+  align-items: center; flex-wrap: wrap;
 }
-header .contenedor{ 
-    display: flex; 
-    align-items: center; 
-    gap: 1rem; 
-}
-
-header img{ 
-    width: 64px; 
-}
-header h1{ 
-    margin: 0; 
-    color: #fff; 
-}
+header .contenedor{ display: flex; align-items: center; gap: 1rem; }
+header img{ width: 64px}
+header h1{ margin: 0; color: #fff}
 
 .menu a{
   color: #fff; 
@@ -47,5 +37,4 @@ header h1{
   transition: background .2s;
 }
 
- 
-
+.menu a:hover, .menu a.activo { background: rgba(255,255,255,.3); }
