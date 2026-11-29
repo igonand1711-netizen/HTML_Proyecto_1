@@ -77,3 +77,6 @@ td img { width: 40px; }
 .bloque h3 { margin: .5rem 0; color: var(--primario); }
 .bloque p { margin: 0; font-size: 0.95rem; line-height: 1.4; }
 .bloque .continente { display: block; font-size: 3.5rem; line-height: 1; }
+.bloque .bandera { height: 90px; display: flex; align-items: center; justify-content: center; }
+.bloque .bandera img { height: 100%; }
+.bloque .bandera span { font-size: 4rem; }
