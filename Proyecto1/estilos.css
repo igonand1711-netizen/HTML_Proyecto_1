@@ -80,3 +80,30 @@ td img { width: 40px; }
 .bloque .bandera { height: 90px; display: flex; align-items: center; justify-content: center; }
 .bloque .bandera img { height: 100%; }
 .bloque .bandera span { font-size: 4rem; }
+
+body:has(#oscuro:checked) {
+    --fondo: #121212;
+    --tarjeta: #1e1e1e;
+    --texto: #ffffff;
+    --primario: #52bdb0;
+}
+
+.interruptor{
+  display: flex; justify-content: flex-end;}
+
+.interruptor {
+    display: flex;
+    position: fixed;
+    align-items: center;
+    bottom: 20px;
+    right: 20px;
+    gap: 8px;
+    background: var(--tarjeta);
+    color: var(--texto);
+    padding: 10px 15px;
+    border-radius: 25px;
+    box-shadow: var(--sombra);
+
+    cursor: pointer;
+    z-index: 100%;
+}
