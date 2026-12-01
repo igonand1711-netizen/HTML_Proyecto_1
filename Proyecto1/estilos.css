@@ -90,3 +90,11 @@ td img { width: 40px; }
 .bloque .bandera { height: 90px; display: flex; align-items: center; justify-content: center; }
 .bloque .bandera img { height: 100%; }
 .bloque .bandera span { font-size: 4rem; }
+
+.interruptor{
+  display: flex;
+  justify-content: flex-end;
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+}
