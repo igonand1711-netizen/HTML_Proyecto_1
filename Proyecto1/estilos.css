@@ -82,12 +82,19 @@ td img { width: 40px; }
   padding: 1.2rem;
   text-align: center;
   border-top: 5px solid var(--primario);
+  background-color: #eaeaea;
 }
 
 .bloque h3 { margin: .5rem 0; color: var(--primario); }
 .bloque p { margin: 0; font-size: 0.95rem; line-height: 1.4; }
 .bloque .continente { display: block; font-size: 3.5rem; line-height: 1; }
-.bloque .bandera { height: 90px; display: flex; align-items: center; justify-content: center; }
+
+.bloque .bandera { 
+  display: flex;
+  height: 90px;
+  align-items: center;
+  justify-content: center; 
+}
 .bloque .bandera img { height: 100%; }
 .bloque .bandera span { font-size: 4rem; }
 
