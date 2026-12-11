@@ -66,13 +66,9 @@ section {
 }
 
 th { background: var(--primario); color: #fff; text-align: left; }
-<<<<<<< HEAD
 th, td { padding: .6rem .8rem; border: none; border-bottom: 1px solid #e6eef0; }
 td img { width: 40px; max-width: 100%; height: auto; }
-=======
 th, td th, td { padding: .6rem .8rem; border: none; border-bottom: 1px solid var(--bordes); }
-td img { width: 40px; }
->>>>>>> eaa376b628f70d64eb35b74bb97fd7c918f316e5
 
 .bloques {
   display: grid;
@@ -101,7 +97,7 @@ td img { width: 40px; }
   align-items: center;
   justify-content: center; 
 }
-.bloque .bandera img { height: 100%; }
+.bloque .bandera img { height: 100%; max-width: 100%; object-fit: contain; }
 .bloque .bandera span { font-size: 4rem; }
 
 .interruptor{
@@ -111,3 +107,9 @@ td img { width: 40px; }
   right: 20px;
   bottom: 20px;
 }
+
+/* Bloques para adaptacion a movil*/
+
+@media (max-width: 768px) {
+  header { padding: 1rem; }
+  header h1 { font-size: 1.5rem; }
