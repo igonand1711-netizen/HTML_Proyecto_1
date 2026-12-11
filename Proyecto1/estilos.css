@@ -108,7 +108,7 @@ th, td th, td { padding: .6rem .8rem; border: none; border-bottom: 1px solid var
   bottom: 20px;
 }
 
-/* Bloques para adaptacion a movil (grandes)*/
+/* Bloques para adaptacion a movil (Grandes)*/
 
 @media (max-width: 768px) {}
   header { padding: 1rem; }
@@ -121,13 +121,21 @@ th, td th, td { padding: .6rem .8rem; border: none; border-bottom: 1px solid var
   justify-content: center;
   gap: .4rem;
 }
-
 .menu a { margin-left: 0; }
 
-  table {
-    display: block;
-    max-width: 100%;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-  }
-  th, td { padding: .5rem .6rem; font-size: .9rem; }
+table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+th, td { padding: .5rem .6rem; font-size: .9rem; }
+
+/* Bloques para adaptacion a movil (Pequeños)*/
+
+@media (max-width: 480px) {}
+  body { padding: 0 .75rem 1.5rem; }
+  header { margin: 0 -.75rem 1rem; padding: .8rem .75rem; }
+  header .contenedor { gap: .6rem; }
+  header img { width: 44px; }
+  header h1 { font-size: 1.25rem; }
