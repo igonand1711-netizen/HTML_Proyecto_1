@@ -121,3 +121,13 @@ th, td th, td { padding: .6rem .8rem; border: none; border-bottom: 1px solid var
   justify-content: center;
   gap: .4rem;
 }
+
+.menu a { margin-left: 0; }
+
+  table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  th, td { padding: .5rem .6rem; font-size: .9rem; }
