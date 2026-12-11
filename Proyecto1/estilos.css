@@ -108,8 +108,16 @@ th, td th, td { padding: .6rem .8rem; border: none; border-bottom: 1px solid var
   bottom: 20px;
 }
 
-/* Bloques para adaptacion a movil*/
+/* Bloques para adaptacion a movil (grandes)*/
 
-@media (max-width: 768px) {
+@media (max-width: 768px) {}
   header { padding: 1rem; }
   header h1 { font-size: 1.5rem; }
+
+.menu {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .4rem;
+}
