@@ -139,3 +139,5 @@ th, td { padding: .5rem .6rem; font-size: .9rem; }
   header .contenedor { gap: .6rem; }
   header img { width: 44px; }
   header h1 { font-size: 1.25rem; }
+
+  .menu a { padding: .35rem .7rem; font-size: .95rem; }
